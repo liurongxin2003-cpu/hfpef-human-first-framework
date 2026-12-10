@@ -1,0 +1,15 @@
+original_cell_type	eligible_hfpef_donors	eligible_control_donors	eligible_total_donors	celltype_eligibility
+Adipocyte	0	2	2	NOT_ELIGIBLE
+Cardiomyocyte	19	24	43	ELIGIBLE
+Endocardial	15	7	22	CONDITIONAL
+Endothelial1	18	24	42	ELIGIBLE
+Endothelial2	6	11	17	CONDITIONAL
+Fibroblast	18	24	42	ELIGIBLE
+Lymphatic_endothelial	5	0	5	NOT_ELIGIBLE
+Lymphocyte	12	8	20	CONDITIONAL
+Macrophage	15	24	39	ELIGIBLE
+Mast_cell	0	0	0	NOT_ELIGIBLE
+Neuronal	1	2	3	NOT_ELIGIBLE
+Pericyte	18	24	42	ELIGIBLE
+Proliferating_macrophage	0	3	3	NOT_ELIGIBLE
+VSMC	8	4	12	NOT_ELIGIBLE

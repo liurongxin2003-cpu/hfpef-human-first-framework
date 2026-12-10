@@ -1,0 +1,44 @@
+omitted_donor	donor_present	measured_pathway_genes	pathway_size	coverage	fgsea_size_eligible	original_NES_missing	reason
+1025	True	499	729	0.6844993141	True	False	Size eligible
+1027	True	492	729	0.6748971193	True	False	Size eligible
+1028	True	492	729	0.6748971193	True	False	Size eligible
+1031	True	491	729	0.6735253772	True	False	Size eligible
+1038	False	492	729	0.6748971193	True	False	Size eligible
+1042	True	498	729	0.683127572	True	False	Size eligible
+1045	False	492	729	0.6748971193	True	False	Size eligible
+1047	True	498	729	0.683127572	True	False	Size eligible
+1049	True	501	729	0.6872427984	False	True	Above frozen fgsea maxSize500
+1052	False	492	729	0.6748971193	True	False	Size eligible
+1059	True	499	729	0.6844993141	True	False	Size eligible
+1066	False	492	729	0.6748971193	True	False	Size eligible
+1068	True	500	729	0.6858710562	True	False	Size eligible
+1070	True	500	729	0.6858710562	True	False	Size eligible
+1071	True	499	729	0.6844993141	True	False	Size eligible
+1078	True	491	729	0.6735253772	True	False	Size eligible
+1079	True	492	729	0.6748971193	True	False	Size eligible
+1082	True	489	729	0.670781893	True	False	Size eligible
+1083	True	501	729	0.6872427984	False	True	Above frozen fgsea maxSize500
+1648	True	492	729	0.6748971193	True	False	Size eligible
+1650	True	492	729	0.6748971193	True	False	Size eligible
+1659	True	501	729	0.6872427984	False	True	Above frozen fgsea maxSize500
+1661	True	502	729	0.6886145405	False	True	Above frozen fgsea maxSize500
+1664	True	502	729	0.6886145405	False	True	Above frozen fgsea maxSize500
+1669	True	491	729	0.6735253772	True	False	Size eligible
+1670	True	492	729	0.6748971193	True	False	Size eligible
+1673	True	492	729	0.6748971193	True	False	Size eligible
+1675	True	492	729	0.6748971193	True	False	Size eligible
+1681	True	490	729	0.6721536351	True	False	Size eligible
+1688	True	500	729	0.6858710562	True	False	Size eligible
+1690	True	491	729	0.6735253772	True	False	Size eligible
+1696	True	490	729	0.6721536351	True	False	Size eligible
+1698	True	502	729	0.6886145405	False	True	Above frozen fgsea maxSize500
+1702	True	501	729	0.6872427984	False	True	Above frozen fgsea maxSize500
+1705	True	502	729	0.6886145405	False	True	Above frozen fgsea maxSize500
+1708	True	492	729	0.6748971193	True	False	Size eligible
+1711	True	500	729	0.6858710562	True	False	Size eligible
+1713	True	492	729	0.6748971193	True	False	Size eligible
+1716	True	499	729	0.6844993141	True	False	Size eligible
+1723	True	492	729	0.6748971193	True	False	Size eligible
+1732	True	491	729	0.6735253772	True	False	Size eligible
+1767	True	501	729	0.6872427984	False	True	Above frozen fgsea maxSize500
+1771	True	501	729	0.6872427984	False	True	Above frozen fgsea maxSize500

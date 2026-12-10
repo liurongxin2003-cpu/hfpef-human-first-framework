@@ -1,0 +1,5 @@
+module_id	original_anchor	display_label	label_basis	label_scope
+HFPM_CM_DOWN_014	Aerobic Respiration And Respiratory Electron Transport	Mitochondrial complex I biogenesis and respiration	Representative Reactome term plus the paired Complex I biogenesis member; core genes are dominated by NDUF/assembly factors	DISPLAY_ONLY
+HFPM_EC1_DOWN_008	Dengue Virus Infection	RNA processing and spliceosome architecture	Shared architecture of the capped pre-mRNA-processing member and core genes dominated by spliceosome/RNA-processing factors; does not imply dengue infection	DISPLAY_ONLY
+HFPM_FB_DOWN_001	Il6 Jak Stat3 Signaling	Proteasome–ubiquitin stress-response architecture	Deterministic core-gene functional consensus: proteasome subunits/regulators and ubiquitin genes recur across the 20 frozen member pathways	DISPLAY_ONLY
+HFPM_FB_DOWN_003	Myc Targets V1	MYC-linked RNA processing and mRNA export	Representative Hallmark anchor retained and refined by RNA-processing/export member pathways and the frozen core-gene consensus	DISPLAY_ONLY

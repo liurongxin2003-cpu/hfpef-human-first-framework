@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Cite the archived version corresponding to the analysis."
+title: "Analysis code for human-first comparison of myocardial programs across HFpEF models and treatments"
+type: software
+version: 2.0.0
+authors:
+  - family-names: Liu
+    given-names: Rongxin
+    affiliation: Qingdao University
+    orcid: "https://orcid.org/0009-0003-5019-3664"
+  - family-names: Niu
+    given-names: Yusheng
+    affiliation: Qingdao University
+keywords:
+  - HFpEF
+  - myocardial transcriptomics
+  - permutation testing
+  - model fidelity
+

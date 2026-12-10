@@ -1,0 +1,3 @@
+study	accession	n_HFpEF	n_reference	reference_type	tissue	layout	mRNA_fastq_bytes	completion	scope
+Ye2023	PRJNA879763 / SRP435751	16	14	CAD surgical referent	LV epicardial biopsy during CABG	PAIRED	61829671073	Public raw RNA-Seq; complete metadata; not reconstructed	Different UVM source; CAD is not healthy myocardium
+Inacio2023	PRJEB62450 / ERP147540	6	4	Aortic-stenosis surgical referent	LV surgical biopsy	SINGLE	15460998489	All ten mRNA runs reconstructed; ten miRNA runs excluded	Distinct Portuguese source; original TableS1 age/sex recovered; imprecise n10 adjustments supplied

@@ -1,0 +1,13 @@
+GSM	title	treatment	processed_alias	original_prefix_group	treatment_group	identity_conflict
+GSM7559351	HFpEF, replicate_1, Ventricular tissue, Bulk RNA-seq	High-fat diet, L-NAME 0.5 g/L in drinking water	con-1	CONTROL	HFPEF	True
+GSM7559352	HFpEF, replicate_2, Ventricular tissue, Bulk RNA-seq	High-fat diet, L-NAME 0.5 g/L in drinking water	con-2	CONTROL	HFPEF	True
+GSM7559353	HFpEF, replicate_3, Ventricular tissue, Bulk RNA-seq	High-fat diet, L-NAME 0.5 g/L in drinking water	con-3	CONTROL	HFPEF	True
+GSM7559354	HFpEF, replicate_4, Ventricular tissue, Bulk RNA-seq	High-fat diet, L-NAME 0.5 g/L in drinking water	con-4	CONTROL	HFPEF	True
+GSM7559355	HFpEF, replicate_5, Ventricular tissue, Bulk RNA-seq	High-fat diet, L-NAME 0.5 g/L in drinking water	con-5	CONTROL	HFPEF	True
+GSM7559356	HFpEF, replicate_6, Ventricular tissue, Bulk RNA-seq	High-fat diet, L-NAME 0.5 g/L in drinking water	con-6	CONTROL	HFPEF	True
+GSM7559357	CON, replicate_1, Ventricular tissue, Bulk RNA-seq	Normal diet, Normal drinking water	HF-1	HFPEF	CONTROL	True
+GSM7559358	CON, replicate_2, Ventricular tissue, Bulk RNA-seq	Normal diet, Normal drinking water	HF-2	HFPEF	CONTROL	True
+GSM7559359	CON, replicate_3, Ventricular tissue, Bulk RNA-seq	Normal diet, Normal drinking water	HF-3	HFPEF	CONTROL	True
+GSM7559360	CON, replicate_4, Ventricular tissue, Bulk RNA-seq	Normal diet, Normal drinking water	HF-4	HFPEF	CONTROL	True
+GSM7559361	CON, replicate_5, Ventricular tissue, Bulk RNA-seq	Normal diet, Normal drinking water	HF-5	HFPEF	CONTROL	True
+GSM7559362	CON, replicate_6, Ventricular tissue, Bulk RNA-seq	Normal diet, Normal drinking water	HF-6	HFPEF	CONTROL	True

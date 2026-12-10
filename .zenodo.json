@@ -1,0 +1,31 @@
+{
+  "title": "Analysis code for human-first comparison of myocardial programs across HFpEF models and treatments",
+  "upload_type": "software",
+  "description": "Versioned original analysis software, fixed module definitions, sample mappings and derived replication inputs for HFpEF myocardial program comparisons. The MIT license applies to original software. See DATA_LICENSE.md for terms and attribution for data and third-party materials.",
+  "version": "2.0.0",
+  "creators": [
+    {
+      "name": "Liu, Rongxin",
+      "affiliation": "Qingdao University",
+      "orcid": "0000-0003-5019-3664"
+    },
+    {
+      "name": "Niu, Yusheng",
+      "affiliation": "Qingdao University"
+    }
+  ],
+  "keywords": [
+    "HFpEF",
+    "myocardial transcriptomics",
+    "permutation testing",
+    "model fidelity"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://doi.org/10.3390/biomedicines11082131",
+      "relation": "isDerivedFrom",
+      "resource_type": "publication-article"
+    }
+  ]
+}
+

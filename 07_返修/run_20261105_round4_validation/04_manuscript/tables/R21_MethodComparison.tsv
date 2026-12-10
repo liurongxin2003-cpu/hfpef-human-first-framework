@@ -1,0 +1,7 @@
+dimension	Hahn_2026	Zong_CAMO_2023	present_study
+Data unit	Donor-resolved human snRNA-seq atlas	Replicated human/model bulk transcriptomes	Human donor×cell-type reference projected to bulk; descriptive matched compartments
+Reference	Cell-specific HFpEF disease landscape; comparison with DCM	Study-specific differential responses across species	Fixed human programs and core membership before downstream access
+Statistic	Differential expression and enrichment	Bayesian posterior DE and concordance/discordance c/d scores	Six-component heuristic with explicit operational gates
+Uncertainty	Original cohort biological replication	Data-variability-aware posterior congruence inference	Donor LOO; animal/tissue intervals; label-null and threshold sensitivity
+Treatment interpretation	Not the present sequential denominator analysis	Includes disease or treatment congruence; pathway/module exploration	Checks represented disease denominator, counter-direction movement and control-proximity RI
+Scope of comparison	Source atlas, not an independent validation cohort	Existing method; no claim of inferiority or numerical superiority	Conceptual extension and own-rule calibration, not a matched-estimand CAMO benchmark

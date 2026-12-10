@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.Rhistory
+.RData
+.env
+.env.*
+*.pem
+*.key
+*.fastq
+*.fastq.gz
+*.bam
+*.h5ad
+*.zip
+replay/
+
